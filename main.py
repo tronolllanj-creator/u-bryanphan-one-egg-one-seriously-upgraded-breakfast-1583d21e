@@ -6,8 +6,7 @@ TEXT = "Crisp one egg directly onto a sizzling ring of crumbled feta until the b
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    content = ''.join([TEXT, '
-'])
+    content = TEXT + chr(10)
     
     # validate
     if not (1 <= len(content) <= 180 and content.strip()):
